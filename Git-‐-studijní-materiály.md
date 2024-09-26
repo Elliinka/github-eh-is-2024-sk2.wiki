@@ -25,5 +25,5 @@
 - `git config --global --unset user.email`
 
 ### Pokud vám tyto příkazy vypisují chybu, zkuste:
-- git config --global --replace-all user.name "Eliska Holubova"
-- git config --global --replace-all user.email "eliska.holubova1@tul.cz"
+- `git config --global --replace-all user.name "Eliska Holubova"`
+- `git config --global --replace-all user.email "eliska.holubova1@tul.cz"`
